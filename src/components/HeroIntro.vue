@@ -21,16 +21,17 @@
     padding-bottom: 6vh;
 }
 .intro-main-ctn{
-    width: 50%;
+    width: 60%;
     margin: 0 auto;
 }
 #into-main-ctn-first-text{
-    font-size: 10vh;
-    height:8vh;
+    font-size: 12vh;
+    height: 10vh;
 }
 #intro-main-ctn-second-text{
     text-transform: uppercase;
-    font-size: 16vh;
+    text-align: center;
+    font-size: 18vh;
     background-color: purple;
 }
 </style>
