@@ -35,8 +35,8 @@
     font-size: 18vh;
     color: #ffffff;
     background-color: #3C2415;
-    border-bottom: 2vh  #3C2415; 
-    border-bottom-style: groove;
+    border-top: 1vh groove #BBBDBF; 
+    border-bottom: 1vh groove #BBBDBF; 
 }
 
 @media screen and (max-width: 1475px) and (min-width: 851px) {
