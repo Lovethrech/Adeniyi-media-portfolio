@@ -49,18 +49,6 @@
     }
 }
 @media screen and (max-width: 850px) {
-    .hero-intro{
-        flex-direction: row;
-        justify-content: center;
-        place-items: center;
-        place-items: center;
-        background-color: indigo;
-        height: 50%;
-    }
-    .intro-main-ctn{
-        width: 60%;
-        margin: 0;
-    }
     #into-main-ctn-first-text{
         font-size: 8vw;
         height: 8vw;
