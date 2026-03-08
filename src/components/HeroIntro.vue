@@ -53,13 +53,12 @@
         flex-direction: row;
         justify-content: center;
         place-items: center;
+        place-items: center;
         background-color: indigo;
-        transform: rotate(-90deg);
         height: 50%;
     }
     .intro-main-ctn{
         width: 60%;
-        height: 100%;
         margin: 0;
     }
     #into-main-ctn-first-text{
