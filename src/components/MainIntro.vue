@@ -3,9 +3,7 @@
         <div id="main-intro-text-ctn">
             <p id="main-intro-text-ctn-quoted-text">
                 <q>
-                    <b id="main-intro-text-ctn-quoted-text-bold">
-                        Driven by Insight, Defined by Creativity
-                    </b>
+                    Driven by Insight, Defined by Creativity
                 </q>
             </p>
             <p id="main-intro-text-ctn-author-name">
@@ -35,11 +33,7 @@
 }
 #main-intro-text-ctn-quoted-text{
     text-transform: capitalize;
-    font-size: 7vh;
-}
-#main-intro-text-ctn-quoted-text-bold{
-    border-bottom: 0.1vh solid #ffffff;
-    padding-bottom: 2vh;
+    font-size: 8vh;
 }
 #main-intro-text-ctn-author-name,#main-intro-text-ctn-author-skills{
     text-transform: uppercase;
