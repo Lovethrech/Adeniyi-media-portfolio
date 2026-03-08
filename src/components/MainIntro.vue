@@ -6,6 +6,7 @@
                     Driven by Insight, Defined by Creativity
                 </q>
             </p>
+            <hr>
             <p id="main-intro-text-ctn-author-name">
                 ADEBAYO ADENIYI SAMUEL
             </p>
@@ -26,7 +27,7 @@
 }
 #main-intro-text-ctn{
     color: #ffffff;
-    width:80%;
+    width:70%;
     border-left: 4vh solid #FFF100;
     padding: 0 3vh;
     text-align: center;
