@@ -25,5 +25,9 @@
     width: 80%;
     height: 30vh;
     margin: 0 auto;
+    font-size: 10vh;
+}
+#into-main-ctn-first-text{
+    
 }
 </style>
