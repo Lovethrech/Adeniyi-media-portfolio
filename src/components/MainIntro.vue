@@ -29,25 +29,28 @@
 #main-intro-text-ctn{
     color: #ffffff;
     width:80%;
-    height: 30vh;
-    border-left: 4vh solid #FFF100
-
+    border-left: 4vh solid #FFF100;
+    padding: 0 3vh;
+    text-align: center;
 }
 #main-intro-text-ctn-quoted-text{
     text-transform: capitalize;
-    font-size: 8vh;
+    font-size: 7vh;
 }
 #main-intro-text-ctn-quoted-text-bold{
     border-bottom: 0.1vh solid #ffffff;
+    padding-bottom: 2vh;
 }
 #main-intro-text-ctn-author-name,#main-intro-text-ctn-author-skills{
     text-transform: uppercase;
 } 
 
 #main-intro-text-ctn-author-name{
-    font-size: 10vh;
+    font-size: 8vh;
+    margin: 3vh 0;
 }
 #main-intro-text-ctn-author-skills{
-
+    font-size: 2vh;
+    letter-spacing: 1vh;
 }
 </style>
