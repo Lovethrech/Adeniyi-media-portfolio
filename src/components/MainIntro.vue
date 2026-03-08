@@ -26,9 +26,11 @@
 }
 #main-intro-text-ctn{
     background-color: orange;
+    color: #ffffff;
     width:80%;
     height: 30vh;
     border-left: 4vh solid #FFF100
+
 }
 #main-intro-text-ctn-quoted-text{
     text-transform: capitalize;
