@@ -15,9 +15,15 @@
 .hero-intro{
     height: 100vh;
     width: 100%;
-    background-color: rgb(212, 160, 160);
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding-bottom: 6vh;
 }
 .intro-main-ctn{
     background-color: orange;
+    width: 80%;
+    height: 30vh;
+    margin: 0 auto;
 }
 </style>
