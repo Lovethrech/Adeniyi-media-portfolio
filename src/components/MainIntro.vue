@@ -3,7 +3,9 @@
         <div id="main-intro-text-ctn">
             <p id="main-intro-text-ctn-quoted-text">
                 <q>
-                    Driven by Insight, Defined by Creativity
+                    <b id="main-intro-text-ctn-quoted-text-bold">
+                        Driven by Insight, Defined by Creativity
+                    </b>
                 </q>
             </p>
             <p id="main-intro-text-ctn-author-name">
@@ -25,7 +27,6 @@
     justify-content: center;
 }
 #main-intro-text-ctn{
-    background-color: orange;
     color: #ffffff;
     width:80%;
     height: 30vh;
@@ -34,13 +35,17 @@
 }
 #main-intro-text-ctn-quoted-text{
     text-transform: capitalize;
+    font-size: 8vh;
+}
+#main-intro-text-ctn-quoted-text-bold{
+    border-bottom: 0.1vh solid #ffffff;
 }
 #main-intro-text-ctn-author-name,#main-intro-text-ctn-author-skills{
     text-transform: uppercase;
 } 
 
 #main-intro-text-ctn-author-name{
-
+    font-size: 10vh;
 }
 #main-intro-text-ctn-author-skills{
 
