@@ -38,4 +38,29 @@
     border-bottom: 2vh  rgba(128, 0, 128, 0.384); 
     border-bottom-style: groove;
 }
+
+@media screen and (max-width: 1475px) and (min-width: 851px) {
+    #into-main-ctn-first-text{
+        font-size: 8vw;
+        height: 8vw;
+    }
+    #intro-main-ctn-second-text{
+        font-size: 10vw;
+    }
+}
+@media screen and (max-width: 850px) {
+    .hero-intro{
+        flex-direction: row;
+        justify-content: center;
+        place-items: center;
+        background-color: indigo;
+    }
+    #into-main-ctn-first-text{
+        font-size: 8vw;
+        height: 8vw;
+    }
+    #intro-main-ctn-second-text{
+        font-size: 10vw;
+    }
+}
 </style>
