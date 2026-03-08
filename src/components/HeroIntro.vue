@@ -27,11 +27,15 @@
 #into-main-ctn-first-text{
     font-size: 12vh;
     height: 10vh;
+    color: brown;
 }
 #intro-main-ctn-second-text{
     text-transform: uppercase;
     text-align: center;
     font-size: 18vh;
+    color: #ffffff;
     background-color: purple;
+    border-bottom: 2vh  rgba(128, 0, 128, 0.384); 
+    border-bottom-style: groove;
 }
 </style>
