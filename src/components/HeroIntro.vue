@@ -15,5 +15,9 @@
 .hero-intro{
     height: 100vh;
     width: 100%;
+    background-color: rgb(212, 160, 160);
+}
+.intro-main-ctn{
+    background-color: orange;
 }
 </style>
