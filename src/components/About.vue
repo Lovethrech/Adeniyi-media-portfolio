@@ -73,6 +73,7 @@
 #about-mini-ctn-text-ctn-desc{
     color: #000000;
     font-size: 2vh;
+    margin-bottom: 3vh;
 }
 #about-mini-ctn-img-ctn{
     width: 40%;
