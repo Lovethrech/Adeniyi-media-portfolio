@@ -8,7 +8,9 @@
             </div>
             <div id="about-mini-ctn">
                 <div id="about-mini-ctn-text-ctn">
+                    <p id="about-mini-ctn-text-ctn-desc">
 
+                    </p>
                 </div>
                 <div id="about-mini-ctn-img-ctn">
 
@@ -42,5 +44,11 @@
     font-size: 3vh;
     border-left: 1vh solid #FFF100;
     padding-left: 1vh;
+}
+
+#about-mini-ctn-img-ctn{
+    width: 30%;
+    height:40vh;
+    background-color: lightsalmon;
 }
 </style>
