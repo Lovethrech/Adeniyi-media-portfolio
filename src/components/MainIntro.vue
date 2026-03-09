@@ -40,7 +40,6 @@
 #main-intro-text-ctn-author-name,#main-intro-text-ctn-author-skills{
     text-transform: uppercase;
 } 
-
 #main-intro-text-ctn-author-name{
     font-size: 7vh;
     margin: 3vh 0;
@@ -50,7 +49,21 @@
     letter-spacing: 1vh;
 }
 
-@media screen and (max-width: ){
-    
+@media screen and (max-width: 950px){
+    #main-intro-text-ctn-quoted-text{
+        font-size:  8vw;
+        margin-bottom: 3vw;
+        line-height: 8vh;
+    }
+    #main-intro-text-ctn-author-name{
+        font-size: 8vw;
+        margin: 3vh 0;
+        line-height: 8vh;
+    }
+    #main-intro-text-ctn-author-skills{
+        font-size: 2vw;
+        letter-spacing: 1vh;
+        line-height: 3vh;
+    }
 }
 </style>
