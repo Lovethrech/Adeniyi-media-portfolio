@@ -33,8 +33,13 @@
 }
 #about-title-ctn{
     background-color: #3C2415;
+    padding: 1vh 2vh;
 }
 #about-title-ctn-name{
+    text-transform: uppercase;
     color: #ffffff;
+    font-size: 3vh;
+    border-left: 1vh solid #FFF100;
+    padding-left: 1vh;
 }
 </style>
