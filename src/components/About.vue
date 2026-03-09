@@ -32,6 +32,7 @@
     background-color: orange;
 }
 #about-title-ctn{
+    width: 10%;
     background-color: #3C2415;
     padding: 1vh 2vh;
 }
