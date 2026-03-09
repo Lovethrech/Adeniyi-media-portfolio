@@ -41,7 +41,6 @@
 }
 .about-main-ctn{
     width:100%;
-    background-color: orange;
 }
 #about-title-ctn{
     width: 10%;
@@ -62,11 +61,11 @@
     margin: 4vh 6vh;
 }
 #about-mini-ctn-text-ctn{
-    
+    width: 60%;
 }
 #about-mini-ctn-text-ctn-desc{
-    color: #ffffff;
-    font-size: 3vh;
+    color: #000000;
+    font-size: 2vh;
 }
 #about-mini-ctn-img-ctn{
     width: 40%;
