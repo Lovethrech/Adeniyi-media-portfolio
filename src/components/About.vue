@@ -14,6 +14,12 @@
                         props, and visual storytelling. My career spans across feature films, short films, 
                         TV commercials, and campaign projects where I have taken on diverse roles 
                         including Art Director, Assistant Art Director, Props Master, Set Dresser, and Set Standby
+                        <br/>
+                        <br>
+                        With a strong eye for detail and a passion for storytelling, I specialize in designing immersive 
+                        environments that enhance narrative impact while ensuring seamless collaboration with directors, 
+                        producers, and creative teams. My versatility and commitment allow me to adapt to any production 
+                        scale—delivering both creative direction and technical execution that leave a lasting impression.
                     </p>
                 </div>
                 <div id="about-mini-ctn-img-ctn">
@@ -52,12 +58,18 @@
 #about-mini-ctn{
     display: flex;
     flex-direction: row;
+    gap: 4vh;
+    margin: 4vh 6vh;
+}
+#about-mini-ctn-text-ctn{
+    
 }
 #about-mini-ctn-text-ctn-desc{
     color: #ffffff;
+    font-size: 3vh;
 }
 #about-mini-ctn-img-ctn{
-    width: 30%;
+    width: 40%;
     height:40vh;
     background-color: lightsalmon;
 }
