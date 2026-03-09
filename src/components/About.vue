@@ -97,4 +97,12 @@
     height: 60vh;
     background-color: lightsalmon;
 }
+
+@media screen and (max-width: 950px) {
+    #about-mini-ctn{
+        flex-direction: column-reverse;
+        gap: 4vh;
+        margin: 4vh 6vh;
+    }
+}
 </style>
