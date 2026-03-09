@@ -9,7 +9,11 @@
             <div id="about-mini-ctn">
                 <div id="about-mini-ctn-text-ctn">
                     <p id="about-mini-ctn-text-ctn-desc">
-
+                        I am <b id="about-mini-ctn-text-ctn-desc-author">Adebayo Adeniyi Samuel</b>, a creative Art Director and Production Designer 
+                        with extensive experience bringing stories to life through compelling set design, 
+                        props, and visual storytelling. My career spans across feature films, short films, 
+                        TV commercials, and campaign projects where I have taken on diverse roles 
+                        including Art Director, Assistant Art Director, Props Master, Set Dresser, and Set Standby
                     </p>
                 </div>
                 <div id="about-mini-ctn-img-ctn">
@@ -45,7 +49,9 @@
     border-left: 1vh solid #FFF100;
     padding-left: 1vh;
 }
-
+#about-mini-ctn-text-ctn-desc{
+    color: #ffffff;
+}
 #about-mini-ctn-img-ctn{
     width: 30%;
     height:40vh;
