@@ -40,11 +40,11 @@
 <style scoped>
 .about{
     width: 100%;
-    height: 100vh;
+    min-height: 100vh;
     display:flex;
     place-items: center;
     justify-content: center;
-    padding: 3vh 0;
+    padding: 7vh 0;
 }
 .about-main-ctn{
     width:100%;
@@ -72,7 +72,7 @@
 }
 #about-mini-ctn-text-ctn-desc{
     color: #000000;
-    font-size: 2.4vh;
+    font-size: 2vh;
     line-height: 5vh;
     margin-bottom: 3vh;
 }
