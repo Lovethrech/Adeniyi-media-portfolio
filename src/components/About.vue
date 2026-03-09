@@ -21,6 +21,13 @@
                         producers, and creative teams. My versatility and commitment allow me to adapt to any production 
                         scale—delivering both creative direction and technical execution that leave a lasting impression.
                     </p>
+                    <div class="about-mini-ctn-text-ctn-contact-btn-ctn">
+                        <a href="tel:+">
+                            <button class="about-mini-ctn-text-ctn-btn">
+                                Contact me
+                            </button>
+                        </a>
+                    </div>
                 </div>
                 <div id="about-mini-ctn-img-ctn">
 
