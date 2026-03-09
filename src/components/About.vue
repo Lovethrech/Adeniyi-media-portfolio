@@ -107,7 +107,7 @@
         text-align: justify;
     }
     #about-mini-ctn-text-ctn-desc{
-        font-size: 1.6vh;
+        font-size: 2vh;
         line-height: 3.4vh;
         margin-bottom: 3vh;
     }
