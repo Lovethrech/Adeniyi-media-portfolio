@@ -25,8 +25,16 @@
     display:flex;
     place-items: center;
     justify-content: center;
+    padding: 3vh 0;
 }
 .about-main-ctn{
+    width:100%;
     background-color: orange;
+}
+#about-title-ctn{
+
+}
+#about-title-ctn-name{
+    
 }
 </style>
