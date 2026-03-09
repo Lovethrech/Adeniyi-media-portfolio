@@ -108,11 +108,15 @@
     }
     #about-mini-ctn-text-ctn-desc{
         font-size: 1.6vh;
-        line-height: 3vh;
+        line-height: 3.4vh;
         margin-bottom: 3vh;
     }
+    .about-mini-ctn-text-btn{
+        font-size: 1.6vh;
+        width: 100%;
+    }
     #about-mini-ctn-img-ctn{
-        width: 60%;
+        width: 100%;
         height: 40vh;
         margin: 0 auto;
     }
