@@ -43,7 +43,7 @@
     width:100%;
 }
 #about-title-ctn{
-    width: 10%;
+    width: 20vh;
     background-color: #3C2415;
     padding: 1vh 2vh;
 }
