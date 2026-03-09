@@ -11,7 +11,7 @@
 
                 </div>
                 <div id="about-mini-ctn-img-ctn">
-                    
+
                 </div>
             </div>
         </div>
@@ -25,8 +25,8 @@
     display:flex;
     place-items: center;
     justify-content: center;
-    background-color: red;
-}.about-main-ctn{
+}
+.about-main-ctn{
     background-color: orange;
 }
 </style>
