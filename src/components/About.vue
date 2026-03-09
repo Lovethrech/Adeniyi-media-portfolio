@@ -72,15 +72,29 @@
 }
 #about-mini-ctn-text-ctn-desc{
     color: #000000;
-    font-size: 2vh;
+    font-size: 2.4vh;
+    line-height: 5vh;
     margin-bottom: 3vh;
 }
 .about-mini-ctn-text-ctn-contact-btn-ctn{
-
+}
+.about-mini-ctn-text-btn{
+    background:transparent;
+    color: #3C2415;
+    font-size: 1.8vh;
+    padding: 1vh 6vh;
+    border: 0.2vh solid #3C2415;
+}
+.about-mini-ctn-text-btn:hover{
+    cursor: pointer;
+    background-color: #3C2415;
+    color: #ffffff;
+    transform: scaleX(0.98);
+    transition: all .2s;
 }
 #about-mini-ctn-img-ctn{
     width: 40%;
-    height:40vh;
+    height: 60vh;
     background-color: lightsalmon;
 }
 </style>
