@@ -101,8 +101,15 @@
 @media screen and (max-width: 950px) {
     #about-mini-ctn{
         flex-direction: column-reverse;
-        gap: 4vh;
-        margin: 4vh 6vh;
+    }
+    #about-mini-ctn-text-ctn{
+        width: 100%;
+        text-align: justify;
+    }
+    #about-mini-ctn-img-ctn{
+        width: 60%;
+        height: 40vh;
+        margin: 0 auto;
     }
 }
 </style>
