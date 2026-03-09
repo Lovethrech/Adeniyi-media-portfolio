@@ -6,6 +6,14 @@
                     about
                 </p>
             </div>
+            <div id="about-mini-ctn">
+                <div id="about-mini-ctn-text-ctn">
+
+                </div>
+                <div id="about-mini-ctn-img-ctn">
+                    
+                </div>
+            </div>
         </div>
     </div>
 </template>
@@ -14,5 +22,11 @@
 .about{
     width: 100%;
     height: 100vh;
+    display:flex;
+    place-items: center;
+    justify-content: center;
+    background-color: red;
+}.about-main-ctn{
+    background-color: orange;
 }
 </style>
