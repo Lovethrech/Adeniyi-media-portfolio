@@ -27,14 +27,14 @@
 }
 #main-intro-text-ctn{
     color: #ffffff;
-    width:70%;
+    width:  80%;
     border-left: 4vh solid #FFF100;
     padding: 0 3vh;
     text-align: center;
 }
 #main-intro-text-ctn-quoted-text{
     text-transform: capitalize;
-    font-size: 8vh;
+    font-size: 7vh;
 }
 #main-intro-text-ctn-author-name,#main-intro-text-ctn-author-skills{
     text-transform: uppercase;
