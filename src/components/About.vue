@@ -106,6 +106,11 @@
         width: 100%;
         text-align: justify;
     }
+    #about-mini-ctn-text-ctn-desc{
+        font-size: 1.6vh;
+        line-height: 3vh;
+        margin-bottom: 3vh;
+    }
     #about-mini-ctn-img-ctn{
         width: 60%;
         height: 40vh;
