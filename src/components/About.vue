@@ -22,8 +22,8 @@
                         scale—delivering both creative direction and technical execution that leave a lasting impression.
                     </p>
                     <div class="about-mini-ctn-text-ctn-contact-btn-ctn">
-                        <a href="tel:+" id="about-mini-ctn-text-ctn-link">
-                            <button class="about-mini-ctn-text-ctn">
+                        <a href="tel:+" id="about-mini-ctn-text-btn-link">
+                            <button class="about-mini-ctn-text-btn">
                                 Contact me
                             </button>
                         </a>
@@ -74,6 +74,9 @@
     color: #000000;
     font-size: 2vh;
     margin-bottom: 3vh;
+}
+.about-mini-ctn-text-ctn-contact-btn-ctn{
+
 }
 #about-mini-ctn-img-ctn{
     width: 40%;
