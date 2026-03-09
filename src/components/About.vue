@@ -49,6 +49,10 @@
     border-left: 1vh solid #FFF100;
     padding-left: 1vh;
 }
+#about-mini-ctn{
+    display: flex;
+    flex-direction: row;
+}
 #about-mini-ctn-text-ctn-desc{
     color: #ffffff;
 }
