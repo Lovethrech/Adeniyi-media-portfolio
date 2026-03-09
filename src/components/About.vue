@@ -32,9 +32,9 @@
     background-color: orange;
 }
 #about-title-ctn{
-
+    background-color: #3C2415;
 }
 #about-title-ctn-name{
-    
+    color: #ffffff;
 }
 </style>
