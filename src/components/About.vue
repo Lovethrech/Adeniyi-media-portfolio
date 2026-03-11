@@ -1,5 +1,5 @@
 <template>
-    <div class="about">
+    <section class="about">
         <div class="about-main-ctn">
             <div id="about-title-ctn">
                 <p id="about-title-ctn-name">
@@ -43,7 +43,7 @@
                 
             </div>
         </div>
-    </div>
+    </section>
 </template>
 
 <style scoped>

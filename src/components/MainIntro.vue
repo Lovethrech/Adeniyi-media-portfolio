@@ -1,5 +1,5 @@
 <template>
-    <div class="main-intro">
+    <section class="main-intro">
         <div id="main-intro-text-ctn">
             <p id="main-intro-text-ctn-quoted-text">
                 <q>
@@ -14,7 +14,7 @@
                 Art Director |  Videographer  | Interior decorator
             </p>
         </div>
-    </div>
+    </section>
 </template>
 
 <style scoped>
