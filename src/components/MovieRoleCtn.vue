@@ -1,5 +1,5 @@
 <script setup>
-import MovieRole from "@/components/MovieRole.vue"
+import MovieRole from "@/components/MovieRole.vue";
 </script>
 
 <template>
