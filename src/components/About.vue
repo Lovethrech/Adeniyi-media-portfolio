@@ -109,6 +109,10 @@
     height: 60vh;
     background-color: lightsalmon;
 }
+#about-mini-ctn-author-ctn{
+    font-size: 3vh;
+    text-align: center;
+}
 
 @media screen and (max-width: 950px) {
     #about-mini-ctn{
