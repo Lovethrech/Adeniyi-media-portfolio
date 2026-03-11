@@ -1,5 +1,5 @@
 <template>
-    <section id="movie-role">
-        
-    </section>
+    <div id="movie-role">
+
+    </div>
 </template>
