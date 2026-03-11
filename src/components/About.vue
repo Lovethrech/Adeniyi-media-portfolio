@@ -29,9 +29,18 @@
                         </a>
                     </div>
                 </div>
-                <div id="about-mini-ctn-img-ctn">
+                <div id="about-mini-ctn-img-and-author-name-ctn">
+                    <div id="about-mini-ctn-img-ctn">
 
+                    </div>
+                    <br/>
+                    <p id="about-mini-ctn-author-ctn">
+                        . 
+                        Adebayo Adeniyi Samuel
+                        .
+                    </p>
                 </div>
+                
             </div>
         </div>
     </div>
@@ -92,8 +101,11 @@
     transform: scaleX(0.98);
     transition: all .2s;
 }
-#about-mini-ctn-img-ctn{
+#about-mini-ctn-img-and-author-name-ctn{
     width: 40%;
+}
+#about-mini-ctn-img-ctn{
+    width: 100%;
     height: 60vh;
     background-color: lightsalmon;
 }
