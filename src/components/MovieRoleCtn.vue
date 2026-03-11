@@ -4,7 +4,7 @@ import MovieRole from "@/components/MovieRole.vue";
 
 <template>
     <section id="movie-role-ctn">
-        <MovieRoleCtn></MovieRoleCtn>
+        <MovieRole></MovieRole>
     </section>
 </template>
 
