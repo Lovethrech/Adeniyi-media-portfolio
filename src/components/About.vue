@@ -22,7 +22,7 @@
                         scale—delivering both creative direction and technical execution that leave a lasting impression.
                     </p>
                     <div class="about-mini-ctn-text-ctn-contact-btn-ctn">
-                        <a href="tel:+" id="about-mini-ctn-text-btn-link">
+                        <a href="  :+" id="about-mini-ctn-text-btn-link">
                             <button class="about-mini-ctn-text-btn">
                                 Contact me
                             </button>
