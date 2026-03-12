@@ -1,4 +1,5 @@
 <script setup>
+import MovieRolePartOneContents from "@/data/movie-role-partOne-contents.json"
 import MovieRole from "@/components/MovieRole.vue";
 </script>
 
