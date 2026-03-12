@@ -1,11 +1,14 @@
 <script setup>
-import MovieRolePartOneContents from "@/data/movie-role-partOne-contents.json"
+import MovieRolePartOneContents from "@/data/movie-role-partOne-contents.json";
 import MovieRole from "@/components/MovieRole.vue";
 </script>
 
 <template>
     <section id="movie-role-ctn">
-        <MovieRole></MovieRole>
+        <MovieRole
+            :MovieRolePartOneContents="MovieRolePartOneContents"
+        >
+        </MovieRole>
     </section>
 </template>
 
