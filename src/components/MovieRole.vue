@@ -16,12 +16,12 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
                             role
                         </th>
                     </tr>
-                    <tr class="table-row-list">
+                    <tr class="table-row-list" v-for="MovieRoleContent in MovieRoleContents" :key="MovieRoleContent.id">
                         <td>
-                            Sunday & lolade 2
+                            {{ MovieRoleContent.movieTitle }}
                         </td>
                         <td>
-                            art director
+                            {{ MovieRoleContent.role }}
                         </td>
                     </tr>
                 </table>
