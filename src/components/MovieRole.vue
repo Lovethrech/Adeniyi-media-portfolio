@@ -27,3 +27,27 @@
         </div>
     </div>
 </template>
+
+<style scoped>
+.movie-role-table{
+    display: table-cell;
+    border: 2px solid #000000;
+    text-align: left;
+    table-layout: auto;
+    border-collapse: collapse;
+}
+.movie-role-table{
+    font-size: 3vh;
+}
+.movie-role-table tr th, .movie-role-table tr td{
+    border: 2px solid #000000;
+    padding: 1vh 2vh;
+}
+.movie-role-table tr th{
+    border: 2px solid #000000;
+    text-transform: uppercase;
+}
+.movie-role-table tr td{
+    text-transform: capitalize;
+}
+</style>
