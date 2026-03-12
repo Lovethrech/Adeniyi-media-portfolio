@@ -13,5 +13,6 @@ import MovieRole from "@/components/MovieRole.vue";
     width: 100%;
     min-height: 100vh;
     background-color: pink;
+    padding: 3vh 6vh;
 }
 </style>
