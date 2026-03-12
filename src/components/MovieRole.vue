@@ -38,12 +38,11 @@
 }
 .movie-role-table{
     font-size: 3vh;
-    width:50vh;
 }
 .movie-role-table tr th, .movie-role-table tr td{
     border: 2px solid #000000;
     padding: 1vh 2vh;
-    
+    min-width:50vh;
 }
 .movie-role-table tr th, .movie-role-table tr td:first-child{
     font-weight: bold;
