@@ -1,5 +1,6 @@
 <script setup>
-
+import { defineProps } from 'vue';
+const {MovieRoleContents}=defineProps(['MovieRoleContents']);
 </script>
 
 <template>
