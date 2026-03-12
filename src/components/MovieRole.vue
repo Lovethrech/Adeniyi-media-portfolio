@@ -43,9 +43,11 @@
     border: 2px solid #000000;
     padding: 1vh 2vh;
 }
+.movie-role-table tr th, .movie-role-table tr td{
+}
 .movie-role-table tr th{
-    border: 2px solid #000000;
     text-transform: uppercase;
+    font-weight: bold;
 }
 .movie-role-table tr td{
     text-transform: capitalize;
