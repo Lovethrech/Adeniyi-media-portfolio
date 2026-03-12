@@ -1,3 +1,7 @@
+<script setup>
+
+</script>
+
 <template>
     <div id="movie-role">
         <div class="movie-role-ctn">
