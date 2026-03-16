@@ -22,7 +22,9 @@ import MovieRole from "@/components/MovieRole.vue";
 #movie-role-ctn{
     width: 100%;
     min-height: 100vh;
-    background-color: pink;
-    padding: 3vh 6vh;
+    padding: 3vh 6vh 3v;
+    display:flex;
+    flex-direction: column;
+    gap: 6vh;
 }
 </style>
