@@ -1,6 +1,6 @@
 <script setup>
 import MovieRolePartOneContents from "@/data/movie-role-partOne-contents.json";
-import MovieRolePartTwoContents form
+import MovieRolePartTwoContents from "@/data/movie-role-partTwo-contents.json";
 import MovieRole from "@/components/MovieRole.vue";
 </script>
 
@@ -10,8 +10,9 @@ import MovieRole from "@/components/MovieRole.vue";
             :MovieRoleContents="MovieRolePartOneContents"
         >
         </MovieRole>
+        <hr/>
         <MovieRole
-            :MovieRoleContents="MovieRolePartOneContents"
+            :MovieRoleContents="MovieRolePartTwoContents"
         >
         </MovieRole>
     </section>
