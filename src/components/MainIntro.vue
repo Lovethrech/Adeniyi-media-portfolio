@@ -50,6 +50,9 @@
 }
 
 @media screen and (max-width: 950px){
+    #main-intro-text-ctn{
+        width: 80%;
+    }
     #main-intro-text-ctn-quoted-text{
         font-size:  5vw;
         margin-bottom: 3vw;
@@ -61,7 +64,7 @@
         line-height: 8vh;
     }
     #main-intro-text-ctn-author-skills{
-        font-size: 1.4vw;
+        font-size: 1.6vw;
         letter-spacing: 1vh;
         line-height: 3vh;
     }
