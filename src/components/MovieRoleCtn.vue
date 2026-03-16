@@ -6,6 +6,9 @@ import MovieRole from "@/components/MovieRole.vue";
 
 <template>
     <section id="movie-role-ctn">
+        <div id="movie-role-ctn-title">
+
+        </div>     
         <MovieRole
             :MovieRoleContents="MovieRolePartOneContents"
         >
@@ -22,7 +25,7 @@ import MovieRole from "@/components/MovieRole.vue";
 #movie-role-ctn{
     width: 100%;
     min-height: 100vh;
-    padding: 3vh 6vh 3v;
+    padding: 8vh 6vh 3vh;
     display:flex;
     flex-direction: column;
     gap: 6vh;
