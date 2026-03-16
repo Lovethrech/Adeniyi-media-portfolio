@@ -28,7 +28,7 @@
 #main-intro-text-ctn{
     color: #ffffff;
     width:  60%;
-    border-left: 4vh solid #FFF100;
+    border-left: 2vh solid #FFF100;
     padding:  3vh 3vh 0  ;
     text-align: center;
 }
@@ -45,23 +45,23 @@
     margin: 3vh 0;
 }
 #main-intro-text-ctn-author-skills{
-    font-size: 2vh;
+    font-size: 1.4vh;
     letter-spacing: 1vh;
 }
 
 @media screen and (max-width: 950px){
     #main-intro-text-ctn-quoted-text{
-        font-size:  8vw;
+        font-size:  5vw;
         margin-bottom: 3vw;
         line-height: 8vh;
     }
     #main-intro-text-ctn-author-name{
-        font-size: 8vw;
+        font-size: 5vw;
         margin: 3vh 0;
         line-height: 8vh;
     }
     #main-intro-text-ctn-author-skills{
-        font-size: 2vw;
+        font-size: 1.4vw;
         letter-spacing: 1vh;
         line-height: 3vh;
     }
