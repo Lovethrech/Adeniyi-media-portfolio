@@ -38,6 +38,9 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
 </template>
 
 <style scoped>
+#movie-role{
+    margin:2vh 6vh;
+}
 .movie-role-table{
     display: table-cell;
     border: 2px solid #000000;
