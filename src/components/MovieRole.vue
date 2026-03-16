@@ -61,7 +61,8 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
 }
 .movie-role-table tr th{
     text-transform: uppercase;
-    
+    background-color: #3c241579;
+    color: #000000;
 }
 .movie-role-table tr td{
     text-transform: capitalize;

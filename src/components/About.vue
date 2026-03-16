@@ -59,14 +59,14 @@
     width:100%;
 }
 #about-title-ctn{
-    width: 20vh;
+    width: 24vh;
     background-color: #3C2415;
-    padding: 1vh 2vh;
+    padding: 1vh 6vh;
 }
 #about-title-ctn-name{
     text-transform: uppercase;
     color: #ffffff;
-    font-size: 3vh;
+    font-size: 3.6vh;
     border-left: 1vh solid #FFF100;
     padding-left: 1vh;
 }

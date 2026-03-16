@@ -33,7 +33,7 @@ import MovieRole from "@/components/MovieRole.vue";
     gap: 6vh;
 }
 #movie-role-ctn-title-ctn{
-    width: 50vh;
+    width: 77vh;
     background-color: #3C2415;
     padding: 1vh 2vh 1vh 6vh;
 }
