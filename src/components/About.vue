@@ -84,8 +84,6 @@
     line-height: 5vh;
     margin-bottom: 3vh;
 }
-.about-mini-ctn-text-ctn-contact-btn-ctn{
-}
 .about-mini-ctn-text-btn{
     background:transparent;
     color: #3C2415;

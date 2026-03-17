@@ -56,15 +56,15 @@
     #main-intro-text-ctn-quoted-text{
         font-size:  5vw;
         margin-bottom: 3vw;
-        line-height: 8vh;
+        line-height: 4vh;
     }
     #main-intro-text-ctn-author-name{
         font-size: 5vw;
         margin: 3vh 0;
-        line-height: 8vh;
+        line-height: 4vh;
     }
     #main-intro-text-ctn-author-skills{
-        font-size: 1.6vw;
+        font-size: 2.6vw;
         letter-spacing: 1vh;
         line-height: 3vh;
     }
