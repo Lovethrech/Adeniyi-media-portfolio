@@ -87,15 +87,18 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
     background-color: red;
 }
 .movie-role-ctn-img-ctn-main img{
-    width:20vh;
+    width:30vh;
+    height:35vh;
 }
 .movie-role-ctn-img-ctn-main:hover{
-
+    border: 0.4vh solid #FFF100;
+    transform:scale(0.98);
+    transition: all .4s;
 }
 .movie-role-ctn-img-ctn-main:nth-child(1){
     grid-column: span 3;
     grid-row:1;
-    width: 60vh;
+    width: 90vh;
     height: 40vh;
 }
 .movie-role-ctn-img-ctn-main:nth-child(1) img{
@@ -128,18 +131,5 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
 .movie-role-ctn-img-ctn-main:nth-child(7){
     grid-column: 3;
     grid-row: 3;
-}
-.movie-role-ctn-img-ctn-main:nth-child(8){
-    width: 60vh;
-    height: 60vh;
-    grid-column: span 3;
-    grid-row:  4;
-}
-.movie-role-ctn-img-ctn-main:nth-child(8) img{
-    width: 100%;
-    aspect-ratio: 1/1;
-    object-fit: fill;
-    display: block;
-    height: 100%;
 }
 </style>
