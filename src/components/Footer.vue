@@ -1,7 +1,7 @@
 <template>
     <footer id="footer">
         <div id="footer-main-ctn">
-            <p class="footer-main-ctn-text">
+            <p id="footer-main-ctn-text">
                 Thank you
             </p>
         </div>
@@ -18,5 +18,14 @@ footer#footer{
     justify-content: center;
     place-items: center;
     border-top: 0.6vh groove #ffffff;
+}
+#footer-main-ctn-text{
+    font-size: 10vh;
+}
+
+@media screen and (max-width: 1000px){
+    #footer-main-ctn-text{
+        font-size: 10vw;
+    }
 }
 </style>

@@ -116,6 +116,7 @@
 @media screen and (max-width: 950px) {
     #about-mini-ctn{
         flex-direction: column-reverse;
+        margin: 4vh 3vh;
     }
     #about-mini-ctn-text-ctn{
         width: 100%;
@@ -136,6 +137,9 @@
     }
     #about-mini-ctn-img-ctn{
         height: 40vh;
+    }
+    #about-title-ctn{
+        padding: 1vh 3vh;
     }
 }
 </style>
