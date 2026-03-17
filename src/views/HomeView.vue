@@ -3,6 +3,7 @@ import HeroIntro from '@/components/HeroIntro.vue';
 import MainIntro from '@/components/MainIntro.vue';
 import About from '@/components/About.vue';
 import MovieRoleCtn from '@/components/MovieRoleCtn.vue';
+import Footer from '@/components/Footer.vue';
 </script>
 
 <template>
@@ -12,4 +13,5 @@ import MovieRoleCtn from '@/components/MovieRoleCtn.vue';
         <About></About>
         <MovieRoleCtn></MovieRoleCtn>
     </main>
+    <Footer></Footer>
 </template>
