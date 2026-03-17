@@ -1,5 +1,6 @@
 <script setup>
 import { defineProps } from 'vue';
+import MovieRoleImages from "@/data/movie-role-images.json";
 const {MovieRoleContents}=defineProps(['MovieRoleContents']);
 </script>
 
