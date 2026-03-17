@@ -127,6 +127,7 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
 @media screen and (max-width: 1000px){
     #movie-role{
         margin:2vh 6vh;
+        background-color: #ffffff8e;
     }
     #movie-role-ctn-img-ctn{
         display: none;
