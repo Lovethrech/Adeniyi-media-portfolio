@@ -89,7 +89,6 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
 }
 .movie-role-ctn-img-ctn-main img{
     width: 30vh;
-    height: 30vh;
 }
 .movie-role-ctn-img-ctn-main:first-child{
     width: 60vh;
