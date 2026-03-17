@@ -88,7 +88,7 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
     grid-template-columns: repeat(2, 1fr);
 }
 .movie-role-ctn-img-ctn-main img{
-    width:    300px;
+    width: 20vh;
 }
 .movie-role-ctn-img-ctn-main:first-child{
     width: 600px;
