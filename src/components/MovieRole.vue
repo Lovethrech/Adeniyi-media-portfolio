@@ -34,8 +34,10 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
             <div id="movie-role-ctn-img-ctn">
                 <div 
                     class="movie-role-ctn-img-ctn-main"
+                    v-for="MovieRoleImage in MovieRoleImages"
+                    :key="MovieRoleImage.id"
                 >
-                    <img src="/public/elesinOba.jpeg" alt="">
+                    <img :src="MovieRoleImage.imgSrc" :alt="MovieRoleImage.imgAlt">
                 </div>
             </div>
         </div>
