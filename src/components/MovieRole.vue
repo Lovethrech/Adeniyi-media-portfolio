@@ -79,4 +79,10 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
 .movie-role-table tr td{
     text-transform: capitalize;
 }
+#movie-role-ctn-img-ctn{
+    display: grid;
+}
+.movie-role-ctn-img-ctn-main:first-child{
+
+}
 </style>
