@@ -41,6 +41,9 @@ import MovieRole from "@/components/MovieRole.vue";
 
 
 @media screen and (max-width:1024px) and (min-width:451px){
+    #movie-role-ctn-title{
+        font-size: 20px;
+    }
     #movie-role-ctn{
         background: url("/public/onobiren.jpeg") center/40vh no-repeat,
         url("/public/elesinOba.jpeg") top 20vh left/40vh no-repeat,
