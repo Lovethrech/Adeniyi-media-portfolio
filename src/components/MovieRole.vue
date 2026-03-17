@@ -134,6 +134,9 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
     #movie-role-ctn-table-ctn{
         width: 100%;
     }
+    .movie-role-table tr th, .movie-role-table tr td{
+        padding: 1vh 2vh;
+    }
     .movie-role-table tr th{
         font-size: 20px;
         width: 50%;
