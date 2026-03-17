@@ -64,7 +64,7 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
     border-collapse: collapse;
 }
 .movie-role-table{
-    font-size: 3vh;
+    font-size: 2vh;
 }
 .movie-role-table tr th, .movie-role-table tr td{
     border: 2px solid #000000;
@@ -74,7 +74,7 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
     font-weight: bold;
 }
 .movie-role-table tr th{
-    font-size: 5vh;
+    font-size: 4vh;
     text-transform: uppercase;
     background-color: #3c241579;
     color: #000000;
@@ -84,7 +84,7 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
 }
 #movie-role-ctn-img-ctn{
     display: grid;
-    background-color: red;
+    background-color: #BBBDBF;
 }
 .movie-role-ctn-img-ctn-main img{
     width:30vh;
@@ -92,7 +92,7 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
 }
 .movie-role-ctn-img-ctn-main:hover{
     border: 0.4vh solid #FFF100;
-    transform:scale(0.98);
+    transform:scale(1.02);
     transition: all .4s;
 }
 .movie-role-ctn-img-ctn-main:nth-child(1){
