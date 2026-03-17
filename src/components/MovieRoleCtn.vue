@@ -40,7 +40,7 @@ import MovieRole from "@/components/MovieRole.vue";
 }
 
 
-@media screen and (max-width:1000px){
+@media screen and (max-width:1024px){
     #movie-role-ctn{
         background: url("/public/onobiren.jpeg") center/40vw no-repeat,
         url("/public/elesinOba.jpeg") top 20vh left/40vw no-repeat,
@@ -50,10 +50,9 @@ import MovieRole from "@/components/MovieRole.vue";
         url("/public/Peppersoup.jpeg") left/25vw no-repeat,
         url("/public/whenNigeriaHappens.jpeg") right/20vw no-repeat;
     }
-}
-@media screen and (max-width:600px){
     #movie-role-ctn-title-ctn{
         width: 100%;
     }
 }
+
 </style>

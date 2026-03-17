@@ -124,10 +124,13 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
     grid-row: 3;
 }
 
-@media screen and (max-width: 1000px){
+@media screen and (max-width: 1024px){
     #movie-role{
         margin:2vh 6vh;
         background-color: #ffffff8e;
+        display:flex;
+        justify-content: center;
+        place-items: center;
     }
     #movie-role-ctn-img-ctn{
         display: none;
