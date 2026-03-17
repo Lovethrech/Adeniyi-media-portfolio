@@ -58,7 +58,6 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
     width: 100%;
 }
 .movie-role-table{
-    display: table-cell;
     border: 2px solid #000000;
     text-align: left;
     table-layout: auto;
@@ -85,7 +84,6 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
 }
 #movie-role-ctn-img-ctn{
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
     background-color: red;
 }
 .movie-role-ctn-img-ctn-main img{
