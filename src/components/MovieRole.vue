@@ -37,7 +37,7 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
                     v-for="MovieRoleImage in MovieRoleImages"
                     :key="MovieRoleImage.id"
                 >
-                    <!-- <img :src="MovieRoleImage.imgSrc" :alt="MovieRoleImage.imgAlt"> -->
+                    <img :src="MovieRoleImage.imgSrc" :alt="MovieRoleImage.imgAlt">
                 </div>
             </div>
         </div>
@@ -46,7 +46,7 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
 
 <style scoped>
 #movie-role{
-    margin:2vh 6vh;
+    margin:2vh 0 2vh 6vh;
 }
 .movie-role-ctn{
     display:flex;
@@ -55,7 +55,7 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
     gap: 3vh;
 }
 #movie-role-ctn-table-ctn{
-    width:70%;
+    width: 100%;
 }
 .movie-role-table{
     display: table-cell;
@@ -65,7 +65,7 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
     border-collapse: collapse;
 }
 .movie-role-table{
-    font-size: 3vh;
+    font-size: 4vh;
 }
 .movie-role-table tr th, .movie-role-table tr td{
     border: 2px solid #000000;
@@ -83,15 +83,16 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
     text-transform: capitalize;
 }
 #movie-role-ctn-img-ctn{
-    width: 100%;
     background-color: red;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
 }
-.movie-role-ctn-img-ctn-main{
-    width: 100%;
+.movie-role-ctn-img-ctn-main img{
+    width: 400px;
 }
 .movie-role-ctn-img-ctn-main:first-child{
+    width: 800px;
+    height: 40vh;
     grid-column: 1/span 2;
     grid-row: 1;
     background-color: orange;
@@ -99,9 +100,9 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
 .movie-role-ctn-img-ctn-main:first-child img{
     width: 100%;
     aspect-ratio: 1/1;
-    object-fit: cover;
+    object-fit: fill;
     display: block;
-    height: auto;
+    height: 100%;
 }
 .movie-role-ctn-img-ctn-main:nth-child(2){
     grid-column: 1;
