@@ -40,15 +40,29 @@ import MovieRole from "@/components/MovieRole.vue";
 }
 
 
-@media screen and (max-width:1024px){
+@media screen and (max-width:1024px) and (min-width:451px){
     #movie-role-ctn{
-        background: url("/public/onobiren.jpeg") center/40vw no-repeat,
-        url("/public/elesinOba.jpeg") top 20vh left/40vw no-repeat,
-        url("/public/Ajose.jpeg") top 15vh right/30vw no-repeat,
-        url("/public/talesOfRamadan.jpeg") bottom left/35vw no-repeat,
-        url("/public/missingItem.jpeg") bottom right/30vw no-repeat,
-        url("/public/Peppersoup.jpeg") left/25vw no-repeat,
-        url("/public/whenNigeriaHappens.jpeg") right/20vw no-repeat;
+        background: url("/public/onobiren.jpeg") center/40vh no-repeat,
+        url("/public/elesinOba.jpeg") top 20vh left/40vh no-repeat,
+        url("/public/Ajose.jpeg") top 15vh right/30vh no-repeat,
+        url("/public/talesOfRamadan.jpeg") bottom left/35vh no-repeat,
+        url("/public/missingItem.jpeg") bottom right/30vh no-repeat,
+        url("/public/Peppersoup.jpeg") left/25vh no-repeat,
+        url("/public/whenNigeriaHappens.jpeg") right/20vh no-repeat;
+    }
+    #movie-role-ctn-title-ctn{
+        width: 100%;
+    }
+}
+@media screen and (max-width:450px){
+    #movie-role-ctn{
+        background: url("/public/onobiren.jpeg") center/30vh no-repeat,
+        url("/public/elesinOba.jpeg") top 20vh left/30vh no-repeat,
+        url("/public/Ajose.jpeg") top 40vh right/20vh no-repeat,
+        url("/public/talesOfRamadan.jpeg") bottom left/30vh no-repeat,
+        url("/public/missingItem.jpeg") bottom right/30vh no-repeat,
+        url("/public/Peppersoup.jpeg") left top 50vh/15vh no-repeat,
+        url("/public/whenNigeriaHappens.jpeg") right bottom 46vh/15vh no-repeat;
     }
     #movie-role-ctn-title-ctn{
         width: 100%;
