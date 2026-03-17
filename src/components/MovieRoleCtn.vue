@@ -38,4 +38,8 @@ import MovieRole from "@/components/MovieRole.vue";
     border-left: 1vh solid #FFF100;
     padding-left: 1vh;
 }
+
+@media screen and (max-width:600px){
+    
+}
 </style>

@@ -123,4 +123,20 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
 .movie-role-ctn-img-ctn-main:nth-child(5), .movie-role-ctn-img-ctn-main:nth-child(6), .movie-role-ctn-img-ctn-main:nth-child(7){
     grid-row: 3;
 }
+
+@media screen and (max-width: 1000px){
+    #movie-role-ctn-img-ctn{
+        display: none;
+    }
+    #movie-role-ctn-table-ctn{
+        width: 100%;
+    }
+    .movie-role-table tr th{
+        font-size: 20px;
+        width: 50%;
+    }
+    .movie-role-table{
+        font-size: 16px;
+    }
+}
 </style>
