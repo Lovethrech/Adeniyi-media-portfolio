@@ -1,18 +1,18 @@
 [
     {
         "id": 1,
-        "imgSrc":"",
-        "imgAlt":""
+        "imgSrc":"/public/elesinOba.jpeg",
+        "imgAlt":"Elesin Oba Image"
     },
     {
         "id": 2,
-        "imgSrc":"",
-        "imgAlt":""
+        "imgSrc":"/public/deeper.jpeg",
+        "imgAlt":"Deeper Image"
     },
     {
         "id": 3,
-        "imgSrc":"",
-        "imgAlt":""
+        "imgSrc":"/public/missingItem.jpeg",
+        "imgAlt":"Missing Item Image"
     },
     {
         "id": 4,
