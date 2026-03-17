@@ -14,7 +14,6 @@ import MovieRole from "@/components/MovieRole.vue";
             :MovieRoleContents="MovieRolePartOneContents"
         >
         </MovieRole>
-        <hr/>
     </section>
 </template>
 
