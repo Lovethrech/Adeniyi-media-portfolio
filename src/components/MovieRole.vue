@@ -31,7 +31,9 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
                 </table>
             </div>
             <div id="movie-role-ctn-img-ctn">
-                <div id="movie-role-ctn-img-ctn-main">
+                <div 
+                    class="movie-role-ctn-img-ctn-main"
+                >
                     <img src="/public/elesinOba.jpeg" alt="">
                 </div>
             </div>
