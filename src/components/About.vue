@@ -31,7 +31,6 @@
                 </div>
                 <div id="about-mini-ctn-img-and-author-name-ctn">
                     <div id="about-mini-ctn-img-ctn">
-
                     </div>
                     <br/>
                     <p id="about-mini-ctn-author-ctn">
@@ -107,7 +106,7 @@
 #about-mini-ctn-img-ctn{
     width: 100%;
     height: 60vh;
-    background-color: lightsalmon;
+    background: url("/public/userProfile.jpg") top/auto no-repeat;
 }
 #about-mini-ctn-author-ctn{
     font-size: 3vh;
@@ -131,10 +130,12 @@
         font-size: 1.6vh;
         width: 100%;
     }
-    #about-mini-ctn-img-ctn{
+    #about-mini-ctn-img-and-author-name-ctn{
         width: 100%;
-        height: 40vh;
         margin: 0 auto;
+    }
+    #about-mini-ctn-img-ctn{
+        height: 40vh;
     }
 }
 </style>
