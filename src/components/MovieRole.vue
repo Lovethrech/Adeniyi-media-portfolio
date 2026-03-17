@@ -88,7 +88,7 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
 }
 .movie-role-ctn-img-ctn-main img{
     width:30vh;
-    height:35vh;
+    height:40vh;
 }
 .movie-role-ctn-img-ctn-main:hover{
     border: 0.4vh solid #FFF100;
@@ -99,7 +99,7 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
     grid-column: span 3;
     grid-row:1;
     width: 90vh;
-    height: 40vh;
+    height: 60vh;
 }
 .movie-role-ctn-img-ctn-main:nth-child(1) img{
     width: 100%;
