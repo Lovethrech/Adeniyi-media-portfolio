@@ -31,7 +31,9 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
                 </table>
             </div>
             <div id="movie-role-ctn-img-ctn">
-
+                <div id="movie-role-ctn-img-ctn-main">
+                    <img src="/public/elesinOba.jpeg" alt="">
+                </div>
             </div>
         </div>
     </div>
@@ -40,6 +42,11 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
 <style scoped>
 #movie-role{
     margin:2vh 6vh;
+}
+.movie-role-ctn{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
 }
 .movie-role-table{
     display: table-cell;
