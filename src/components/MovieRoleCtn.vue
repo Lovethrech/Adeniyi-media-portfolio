@@ -41,6 +41,9 @@ import MovieRole from "@/components/MovieRole.vue";
 
 
 @media screen and (max-width:1024px) and (min-width:451px){
+    #movie-role-ctn-title-ctn{
+        padding: 1vh 3vh;
+    }
     #movie-role-ctn-title{
         font-size: 20px;
     }
