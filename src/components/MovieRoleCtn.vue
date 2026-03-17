@@ -40,6 +40,8 @@ import MovieRole from "@/components/MovieRole.vue";
 }
 
 @media screen and (max-width:600px){
-    
+    #movie-role-ctn-title-ctn{
+        width: 100%;
+    }
 }
 </style>
