@@ -1,5 +1,5 @@
 <script setup>
-import MovieRolePartOneContents from "@/data/movie-role-partOne-contents.json";
+import MovieRoleContents from "@/data/movie-role-contents.json";
 import MovieRole from "@/components/MovieRole.vue";
 </script>
 
@@ -11,7 +11,7 @@ import MovieRole from "@/components/MovieRole.vue";
             </p>
         </div>     
         <MovieRole
-            :MovieRoleContents="MovieRolePartOneContents"
+            :MovieRoleContents="MovieRoleContents"
         >
         </MovieRole>
     </section>
