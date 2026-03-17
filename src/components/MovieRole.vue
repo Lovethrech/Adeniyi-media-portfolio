@@ -85,13 +85,13 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
 }
 #movie-role-ctn-img-ctn{
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 2fr);
 }
 .movie-role-ctn-img-ctn-main img{
-    width: 40vh;
+    width: 20vh;
 }
 .movie-role-ctn-img-ctn-main:first-child{
-    width: 80vh;
+    width: 40vh;
     height: 40vh;
     grid-column: 1/ span 2/ span 3;
     grid-row: 1;
@@ -132,7 +132,7 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
     width: 60vh;
     height: 60vh;
     grid-column: 1/span 2/span 3;
-    grid-row:  5;
+    grid-row:  4;
 }
 .movie-role-ctn-img-ctn-main:nth-child(8) img{
     width: 100%;
