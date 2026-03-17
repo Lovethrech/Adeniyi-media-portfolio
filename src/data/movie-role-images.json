@@ -1,42 +1,42 @@
 [
     {
         "id": 1,
-        "imgSrc":"/public/elesinOba.jpeg",
+        "imgSrc":"/elesinOba.jpeg",
         "imgAlt":"Elesin Oba Image"
     },
     {
         "id": 2,
-        "imgSrc":"/public/deeper.jpeg",
+        "imgSrc":"/deeper.jpeg",
         "imgAlt":"Deeper Image"
     },
     {
         "id": 3,
-        "imgSrc":"/public/missingItem.jpeg",
+        "imgSrc":"/missingItem.jpeg",
         "imgAlt":"Missing Item Image"
     },
     {
         "id": 4,
-        "imgSrc":"/public/Ajose.jpeg",
+        "imgSrc":"/Ajose.jpeg",
         "imgAlt":"Ajose Image"
     },
     {
         "id": 5,
-        "imgSrc":"/public/talesOfRamadan.jpeg",
+        "imgSrc":"/talesOfRamadan.jpeg",
         "imgAlt":"talesOfRamadan Image"
     },
     {
         "id": 6,
-        "imgSrc":"/public/whenNigeriaHappens.jpeg",
+        "imgSrc":"/whenNigeriaHappens.jpeg",
         "imgAlt":"When-Nigeria-Happens Image"
     },
     {
         "id": 7,
-        "imgSrc":"/public/Peppersoup.jpeg",
+        "imgSrc":"/Peppersoup.jpeg",
         "imgAlt":"Peppersoup Image"
     },
     {
         "id": 8,
-        "imgSrc":"/public/onobiren.jpeg",
+        "imgSrc":"/onobiren.jpeg",
         "imgAlt":"Onobiren Image"
     }
 ]
