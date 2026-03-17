@@ -38,25 +38,5 @@
         "id": 8,
         "imgSrc":"/public/onobiren.jpeg",
         "imgAlt":"Onobiren Image"
-    },
-    {
-        "id": 9,
-        "imgSrc":"",
-        "imgAlt":""
-    },
-    {
-        "id": 10,
-        "imgSrc":"",
-        "imgAlt":""
-    },
-    {
-        "id": 11,
-        "imgSrc":"",
-        "imgAlt":""
-    },
-    {
-        "id": 12,
-        "imgSrc":"",
-        "imgAlt":""
     }
 ]
