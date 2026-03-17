@@ -86,6 +86,7 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
 #movie-role-ctn-img-ctn{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
+    background-color: red;
 }
 .movie-role-ctn-img-ctn-main img{
     width: 20vh;
@@ -95,7 +96,6 @@ const {MovieRoleContents}=defineProps(['MovieRoleContents']);
     height: 40vh;
     grid-column: 1/span 2/span 3;
     grid-row: 1;
-    background-color: orange;
 }
 .movie-role-ctn-img-ctn-main:first-child img{
     width: 100%;
