@@ -42,7 +42,9 @@ import MovieRole from "@/components/MovieRole.vue";
 
 @media screen and (max-width:1000px){
     #movie-role-ctn{
-        background: url("/public/onobiren.jpeg") center/200px no-repeat;
+        background: url("/public/onobiren.jpeg") center/30vw no-repeat,
+        url("/public/elesinOba.jpeg") top 20vh left/40vw no-repeat,
+        url("/public/Ajose.jpeg") top 15vh right/30vw no-repeat;
     }
 }
 @media screen and (max-width:600px){
