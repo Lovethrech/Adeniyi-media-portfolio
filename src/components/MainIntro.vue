@@ -38,6 +38,9 @@
 #main-intro-text-ctn-quoted-text{
     text-transform: capitalize;
     font-size:  5vh;
+    font-family: "Train One", system-ui;
+    font-weight: 800;
+    font-style: normal;
     margin-bottom: 3vh;
 }
  
