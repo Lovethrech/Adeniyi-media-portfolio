@@ -13,7 +13,7 @@
 
 <style scoped>
 .hero-intro{
-    background: url("/public/onobiren.jpeg") center/40vh no-repeat,
+    background: url("/public/onobiren.jpeg") center/20vw no-repeat,
         url("/public/elesinOba.jpeg") top 20vh left/40vh no-repeat,
         url("/public/Ajose.jpeg") top 15vh right/30vh no-repeat,
         url("/public/talesOfRamadan.jpeg") bottom left/35vh no-repeat,
