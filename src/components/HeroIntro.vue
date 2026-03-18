@@ -9,7 +9,6 @@
                     portfolio
                 </p>
             </div>
-            
         </div>
     </header>
 </template>
@@ -20,12 +19,17 @@
     background-size: cover;
     height: 100vh;
     width: 100%;
+}
+.intro-main-ctn{
+    width: 100%;
+    height: 100%;
+    background-color: #3C2415;
     display: flex;
     flex-direction: column;
     justify-content: end;
     padding-bottom: 6vh;
 }
-.intro-main-ctn{
+.intro-mini-ctn{
     width: 60%;
     margin: 0 auto;
 }
