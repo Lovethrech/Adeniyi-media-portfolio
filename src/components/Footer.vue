@@ -20,12 +20,15 @@ footer#footer{
     border-top: 0.6vh groove #ffffff;
 }
 #footer-main-ctn-text{
-    font-size: 10vh;
+    font-size: 18vh;
+    font-family: "Tangerine", cursive;
+    font-weight: 700;
+    font-style: normal;
 }
 
 @media screen and (max-width: 1000px){
     #footer-main-ctn-text{
-        font-size: 10vw;
+        font-size: 17vw;
     }
 }
 </style>

@@ -114,6 +114,9 @@
 }
 #about-mini-ctn-author-ctn{
     font-size: 3vh;
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
     text-align: center;
 }
 
