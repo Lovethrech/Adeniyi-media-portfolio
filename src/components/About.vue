@@ -104,14 +104,14 @@
 #about-mini-ctn-img-ctn{
     width: 100%;
     height: 60vh;
-    background: url("/public/userProfile.jpg") top/auto no-repeat;
+    background: url("/public/userProfile.jpg") top/500px no-repeat;
 }
 #about-mini-ctn-author-ctn{
     font-size: 3vh;
     text-align: center;
 }
 
-@media screen and (max-width: 950px) {
+@media screen and (max-width: 1024px) {
     #about-mini-ctn{
         flex-direction: column-reverse;
         margin: 4vh 3vh;
@@ -139,5 +139,9 @@
     #about-title-ctn{
         padding: 1vh 3vh;
     }
+    #about-mini-ctn-author-ctn{
+    font-size: 3vh;
+    text-align: center;
+}
 }
 </style>
