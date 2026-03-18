@@ -36,6 +36,9 @@
 #into-main-ctn-first-text{
     font-size: 12vh;
     color: #aaa6a6;
+    font-family: "Tangerine", cursive;
+    font-weight: 700;
+    font-style: normal;
 }
 #intro-main-ctn-second-text{
     text-transform: uppercase;
@@ -43,6 +46,10 @@
     font-size: 18vh;
     color: #ffffff;
     background-color: #3C2415;
+    font-family: "Bodoni Moda SC", serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
     border-top: 0.5vh inset #0000008c;
     border-bottom: 1vh outset #00000063;
 }
