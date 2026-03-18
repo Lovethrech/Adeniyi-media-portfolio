@@ -13,6 +13,7 @@
 
 <style scoped>
 .hero-intro{
+    
     height: 100vh;
     width: 100%;
     display: flex;
