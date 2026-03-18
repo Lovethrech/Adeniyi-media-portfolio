@@ -13,12 +13,7 @@
 
 <style scoped>
 .hero-intro{
-    background: url("/public/onobiren.jpeg") bottom left/32vh no-repeat,
-        url("/public/elesinOba.jpeg") top left/20vh no-repeat,
-        url("/public/elesinOba.jpeg") bottom right/20vh no-repeat,
-        url("/public/onobiren.jpeg") top right/20vh no-repeat,
-        url("/public/deeper.jpeg") left/20vh no-repeat
-    ;
+    background: url("/public/onobiren.jpeg") center/32vh no-repeat;
     height: 100vh;
     width: 100%;
     display: flex;
