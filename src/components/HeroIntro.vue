@@ -13,9 +13,9 @@
 
 <style scoped>
 .hero-intro{
-    background: url("/public/onobiren.jpeg") center/20vw no-repeat,
-        url("/public/elesinOba.jpeg") top left/40vh no-repeat,
-        url("/public/Ajose.jpeg") top 15vh right/30vh no-repeat,
+    background: url("/public/onobiren.jpeg") center/30vw no-repeat,
+        url("/public/elesinOba.jpeg") top left/50vh no-repeat,
+        url("/public/Ajose.jpeg") top right/30vh no-repeat,
         url("/public/talesOfRamadan.jpeg") bottom left/35vh no-repeat,
         url("/public/missingItem.jpeg") bottom right/30vh no-repeat,
         url("/public/Peppersoup.jpeg") left/25vh no-repeat,
