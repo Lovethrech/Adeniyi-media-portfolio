@@ -55,21 +55,27 @@
 }
 
 @media screen and (max-width: 1475px) and (min-width: 851px) {
+    .intro-mini-ctn{
+        width: 70%;
+        margin: 0 auto;
+    }
     #into-main-ctn-first-text{
         font-size: 8vw;
-        height: 8vw;
     }
     #intro-main-ctn-second-text{
         font-size: 10vw;
     }
 }
 @media screen and (max-width: 850px) {
+    .intro-mini-ctn{
+        width: 80%;
+        margin: 0 auto;
+    }
     #into-main-ctn-first-text{
-        font-size: 8vw;
-        height: 8vw;
+        font-size: 10vw;
     }
     #intro-main-ctn-second-text{
-        font-size: 10vw;
+        font-size: 13vw;
     }
 }
 </style>
