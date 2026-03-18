@@ -34,9 +34,7 @@
                     </div>
                     <br/>
                     <p id="about-mini-ctn-author-ctn">
-                        . 
                         Adebayo Adeniyi Samuel
-                        .
                     </p>
                 </div>
                 
@@ -140,8 +138,8 @@
         padding: 1vh 3vh;
     }
     #about-mini-ctn-author-ctn{
-    font-size: 3vh;
-    text-align: center;
-}
+        font-size: 30px;
+        text-align: center;
+    }
 }
 </style>
