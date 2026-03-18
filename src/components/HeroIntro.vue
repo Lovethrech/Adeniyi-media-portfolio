@@ -13,13 +13,12 @@
 
 <style scoped>
 .hero-intro{
-    background: url("/public/onobiren.jpeg") center/30vw no-repeat,
-        url("/public/elesinOba.jpeg") top left/50vh no-repeat,
-        url("/public/Ajose.jpeg") top right/30vh no-repeat,
-        url("/public/talesOfRamadan.jpeg") bottom left/35vh no-repeat,
-        url("/public/missingItem.jpeg") bottom right/30vh no-repeat,
-        url("/public/Peppersoup.jpeg") left/25vh no-repeat,
-        url("/public/whenNigeriaHappens.jpeg") right/20vh no-repeat;
+    background: url("/public/onobiren.jpeg") bottom left/32vh no-repeat,
+        url("/public/elesinOba.jpeg") top left/20vh no-repeat,
+        url("/public/elesinOba.jpeg") bottom right/20vh no-repeat,
+        url("/public/onobiren.jpeg") top right/20vh no-repeat,
+        url("/public/deeper.jpeg") left/20vh no-repeat
+    ;
     height: 100vh;
     width: 100%;
     display: flex;
