@@ -19,7 +19,7 @@
                         With a strong eye for detail and a passion for storytelling, I specialize in designing immersive 
                         environments that enhance narrative impact while ensuring seamless collaboration with directors, 
                         producers, and creative teams. My versatility and commitment allow me to adapt to any production 
-                        scale—delivering both creative direction and technical execution that leave a lasting impression.
+                        scale, delivering both creative direction and technical execution that leave a lasting impression.
                     </p>
                     <div class="about-mini-ctn-text-ctn-contact-btn-ctn">
                         <a href="https://wa.me/2348065986763" id="about-mini-ctn-text-btn-link">
@@ -79,10 +79,14 @@
 #about-mini-ctn-text-ctn-desc{
     color: #000000;
     font-size: 2vh;
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
     line-height: 5vh;
     margin-bottom: 3vh;
 }
 .about-mini-ctn-text-btn{
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
     background:transparent;
     color: #3C2415;
     font-size: 1.8vh;
