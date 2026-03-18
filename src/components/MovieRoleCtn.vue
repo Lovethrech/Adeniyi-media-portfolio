@@ -35,6 +35,10 @@ import MovieRole from "@/components/MovieRole.vue";
     text-transform: uppercase;
     color: #ffffff;
     font-size: 3vh;
+    font-family: "Bodoni Moda SC", serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
     border-left: 1vh solid #FFF100;
     padding-left: 1vh;
 }
