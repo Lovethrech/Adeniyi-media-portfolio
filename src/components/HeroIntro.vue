@@ -23,7 +23,7 @@
 .intro-main-ctn{
     width: 100%;
     height: 100%;
-    background-color: #3C2415;
+    background-color: #ffffffa8;
     display: flex;
     flex-direction: column;
     justify-content: end;
