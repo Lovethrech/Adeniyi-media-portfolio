@@ -36,7 +36,7 @@
 #into-main-ctn-first-text{
     font-size: 12vh;
     height: 10vh;
-    color: #3C2415;
+    color: #ffffff;
 }
 #intro-main-ctn-second-text{
     text-transform: uppercase;
@@ -44,8 +44,8 @@
     font-size: 18vh;
     color: #ffffff;
     background-color: #3C2415;
-    border-top: 1vh groove #BBBDBF; 
-    border-bottom: 1vh groove #BBBDBF; 
+    border-top: 0.5vh inset #0000008c;
+    border-bottom: 1vh outset #00000063;
 }
 
 @media screen and (max-width: 1475px) and (min-width: 851px) {
