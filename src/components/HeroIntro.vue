@@ -35,8 +35,7 @@
 }
 #into-main-ctn-first-text{
     font-size: 12vh;
-    height: 10vh;
-    color: #ffffff;
+    color: #aaa6a6;
 }
 #intro-main-ctn-second-text{
     text-transform: uppercase;
