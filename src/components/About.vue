@@ -116,7 +116,7 @@
     font-size: 3vh;
     font-family: "Work Sans", sans-serif;
     font-optical-sizing: auto;
-    font-weight: 800;
+    font-weight: 600;
     text-align: center;
 }
 
