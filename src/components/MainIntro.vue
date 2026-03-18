@@ -43,14 +43,18 @@
     font-style: normal;
     margin-bottom: 3vh;
 }
- 
 #main-intro-text-ctn-author-name{
     font-size: 5vh;
     margin: 3vh 0;
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
 }
 #main-intro-text-ctn-author-skills{
     font-size: 1.4vh;
     letter-spacing: 1vh;
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
 }
 
 @media screen and (max-width: 950px){
