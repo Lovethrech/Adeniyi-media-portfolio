@@ -32,14 +32,15 @@
     padding:  3vh 3vh 0  ;
     text-align: center;
 }
+#main-intro-text-ctn-quoted-text, #main-intro-text-ctn-author-name,#main-intro-text-ctn-author-skills{
+    text-transform: uppercase;
+}
 #main-intro-text-ctn-quoted-text{
     text-transform: capitalize;
     font-size:  5vh;
     margin-bottom: 3vh;
 }
-#main-intro-text-ctn-author-name,#main-intro-text-ctn-author-skills{
-    text-transform: uppercase;
-} 
+ 
 #main-intro-text-ctn-author-name{
     font-size: 5vh;
     margin: 3vh 0;
