@@ -65,6 +65,9 @@ import MovieRole from "@/components/MovieRole.vue";
     }
 }
 @media screen and (max-width:450px){
+    #movie-role-ctn-title-ctn{
+        padding: 1vh 3vh;
+    }
     #movie-role-ctn{
         background: url("/public/onobiren.jpeg") center/30vh no-repeat,
         url("/public/elesinOba.jpeg") top 20vh left/30vh no-repeat,
